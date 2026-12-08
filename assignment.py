@@ -28,6 +28,14 @@ class Rectangle:
 # Exercise 3
 class Counter:
     def __init__(self):
+        self.Count=0
+    def Increase(self):
+        self.Count+=1
+    def Decrease(self):
+        if self.Count>0:
+            self.Count-=1
+    def Reset(self):
+        self.Count=0
         pass
 
 
