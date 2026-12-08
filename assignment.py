@@ -14,13 +14,16 @@ class Pet:
 # Exercise 2
 class Rectangle:
     def __init__(self, pWidth, pHeight):
-        self.width=pWidth
-        self.height=pHeight
+        self.__width = pWidth
+        self.__height = pHeight
+
     def Area(self):
-        return self.width*self.height
+        return self.__width * self.__height
+
     def Perimeter(self):
-        return (self.width+self.height)*2
+        return (self.__width + self.__height) * 2
         pass
+
 
 
 # Exercise 3
