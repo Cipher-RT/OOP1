@@ -5,9 +5,9 @@
 # Exercise 1
 class Pet:
     def __init__(self, pName, pAnimal, pAge):
-        self.__Name=pName
-        self.__Animal=pAnimal
-        self.__Age=pAge
+        self.Name = pName
+        self.Animal = pAnimal
+        self.Age = pAge
         pass
 
 
