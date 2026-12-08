@@ -64,7 +64,7 @@ class Student:
             return "U"
 
     def Report(self):
-        return self.Name + "scored " + str(self.Score) + " (" + self.Grade() + ")"
+        return self.Name + " scored " + str(self.Score) + " (" + self.Grade() + ")"
 
 
 # Exercise 5
